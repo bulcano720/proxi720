@@ -1,5 +1,5 @@
 
-    import os
+import os
 import base64
 import streamlit as st
 from groq import Groq
@@ -150,7 +150,7 @@ def invocar_llama(mensajes):
         messages=mensajes, 
         model="openai/gpt-oss-120b", 
         max_tokens=1500, 
-        temperature=0.3 # Bajamos la temperatura para que sea más preciso y técnico
+        temperature=0.3 
     )
     return response.choices[0].message.content
 
